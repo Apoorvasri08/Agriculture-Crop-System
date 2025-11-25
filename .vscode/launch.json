@@ -1,0 +1,48 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GatewayApplication",
+            "request": "launch",
+            "mainClass": "com.APIGateway.Gateway.GatewayApplication",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "OrderApplication",
+            "request": "launch",
+            "mainClass": "com.OrderMS.Order.OrderApplication",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "EurekaApplication",
+            "request": "launch",
+            "mainClass": "com.EurekaMS.Eureka.EurekaApplication",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "CartApplication",
+            "request": "launch",
+            "mainClass": "CartApplication",
+            "projectName": "Cart"
+        },
+        {
+            "type": "java",
+            "name": "CartApplication",
+            "request": "launch",
+            "mainClass": "com.CartMS.Cart.CartApplication"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-CropApplication<Crop>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.CropMS.Crop.CropApplication",
+            "projectName": "Crop",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
