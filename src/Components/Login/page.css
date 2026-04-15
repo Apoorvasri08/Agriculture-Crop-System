@@ -1,0 +1,11 @@
+.page{
+    background-image: url('./Background-images.jpg');
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: right;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}

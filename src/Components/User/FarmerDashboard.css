@@ -1,0 +1,86 @@
+/* FarmerDashboard.css */
+.dashboard-page {
+  background-image: url('./Background-images.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  text-align: center;
+  padding: 20px;
+}
+
+.dashboard-container {
+  max-width: 400px;
+  width: 100%;
+  margin: 20px 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  margin-right: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-form .form-group {
+  margin-bottom: 15px;
+}
+
+.dashboard-form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.dashboard-form input[type="text"],
+.dashboard-form input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.dashboard-form button[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 3px;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.dashboard-form button[type="submit"]:hover {
+  background-color: #333
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.button-container button {
+  padding: 10px;
+  background-color:#333;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  flex: 1;
+  margin-right: 10px;
+}
+
+.button-container button:hover {
+  background-color: #333;
+}
+
+.button-container button:last-child {
+  margin-right: 0;
+}

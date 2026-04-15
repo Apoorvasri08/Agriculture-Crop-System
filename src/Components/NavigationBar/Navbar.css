@@ -1,0 +1,78 @@
+.navbar {
+    background-color: rgba(177, 161, 69, 0.5);
+    color: rgb(46, 34, 10);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo img {
+    height: 40px; /* Adjust the height of the logo as needed */
+    margin-right: 10px;
+}
+
+.navbar-heading {
+    font-size: 1.5rem;
+    margin-right: auto;
+}
+
+.navbar-search {
+    display: flex;
+}
+
+.search-input {
+    min-width: 550px;
+    margin-left: 50px;
+    padding: 5px;
+    border: none;
+    border-radius: 4px;
+    width: 600px;
+}
+
+.search-button {
+    padding: 5px 10px;
+    margin-left: 15px;
+    margin-right: 15px;
+    border: none;
+    border-radius: 4px;
+    height: 50px;
+    background-color: #333;
+    color: #fff;
+    cursor: pointer;
+}
+
+.search-button:hover {
+    background-color: #777;
+}
+
+.navbar-links {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li {
+    margin-right: 20px;
+}
+
+.navbar-links li a {
+    color: #333;
+    text-decoration: none;
+}
+
+.navbar-links li a:hover {
+    text-decoration: underline;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    width: 60px; /* Adjust size as needed */
+    height: auto;
+    margin-right: 1rem; /* Space between logo and heading */
+}

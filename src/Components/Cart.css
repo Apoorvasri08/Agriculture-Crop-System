@@ -1,0 +1,131 @@
+.cart-page {
+  background-image: url('./images/Background-images.jpg');
+  background-size: cover;
+  background-position: center;
+  color: rgb(46, 34, 10);
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.h2{
+  color: white;
+}
+
+.cart-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.total-section {
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+}
+
+.total-section.h2{
+  color: white;
+}
+
+.order-table th, .order-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.order-table th {
+  background-color: #eee;
+}
+
+.order-table td {
+  background-color: #fff;
+}
+
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.order-container{
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  color: black;
+}
+
+.cart-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.cart-item img {
+  max-width: 80px;
+  height: 80px;
+  margin-right: 20px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.quantity-input {
+  width: 50px;
+  text-align: center;
+  margin-left: 20px;
+}
+
+.remove-from-cart-button {
+  padding: 8px 15px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.remove-from-cart-button:hover {
+  background-color: #d32f2f;
+}
+
+.total-section {
+  margin-top: 20px;
+}
+
+.payment-button {
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.payment-button:hover {
+  background-color: #333;
+}
+.total-section{
+  color: black;
+}
+
+.download-button{
+  margin-bottom: 10px;
+}

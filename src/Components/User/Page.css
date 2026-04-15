@@ -1,0 +1,13 @@
+.Page{
+    background-image: url('./Background-images.jpg');
+    background-size: cover;
+    
+}
+
+.delete-page-button{
+    margin-top: 7px;
+}
+
+.update-crop-button{
+    margin-left: 10px;
+}

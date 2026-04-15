@@ -1,0 +1,79 @@
+.contact-page {
+    background-image: url('./images/Background-images.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: right;
+    color: rgb(46, 34, 10);
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 20px;
+    margin-left: 350px;
+}
+
+.contact-form label {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.social-media {
+    text-align: center;
+}
+
+.social-media h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: white;
+}
+
+.social-media-links {
+    display: flex;
+    color: white;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-media-links img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+}
+
+.social-media-links img:hover {
+    transform: scale(1.1);
+}
+
+.thank-you-message {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+
+.thank-you-message h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.thank-you-message p {
+    font-size: 16px;
+    color: white;
+}

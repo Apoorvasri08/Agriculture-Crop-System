@@ -1,0 +1,42 @@
+.order-page {
+    background-image: url('./Background-images.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 64.5vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  
+  .order-page h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: white;
+  }
+  
+  .order-page p {
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    color: white;
+  }
+  
+  .order-page button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: white;
+    background-color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .order-page button:hover {
+    background-color: #333;
+  }
+  
